@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Fundamentals Assignment</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mastering JavaScript Fundamentals</h1>
+            <p>Explore essential JavaScript concepts: variables, conditionals, functions, loops, and DOM manipulation</p>
+        </header>
+        
+        <!-- Part 1: JavaScript Basics -->
+        <section class="part">
+            <h2>Part 1: JavaScript Basics</h2>
+            <p>Variables, data types, operators, and conditionals</p>
+            
+            <div class="flex-container">
+                <div class="card">
+                    <h3>User Input Processing</h3>
+                    <p>Enter your name and age:</p>
+                    <input type="text" id="nameInput" placeholder="Your name">
+                    <input type="number" id="ageInput" placeholder="Your age" min="1" max="120">
+                    <button onclick="processUserInput()">Process Input</button>
+                    <div class="output-box" id="userOutput"></div>
+                </div>
+                
+                <div class="card">
+                    <h3>Number Checker</h3>
+                    <p>Enter a number to check if it's positive, negative, or zero:</p>
+                    <input type="number" id="numberInput" placeholder="Enter a number">
+                    <button onclick="checkNumber()">Check Number</button>
+                    <div class="output-box" id="numberOutput"></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Part 2: JavaScript Functions -->
+        <section class="part">
+            <h2>Part 2: JavaScript Functions</h2>
+            <p>Reusable blocks of logic for common tasks</p>
+            
+            <div class="flex-container">
+                <div class="card">
+                    <h3>Calculate Total Price</h3>
+                    <p>Enter item price and quantity:</p>
+                    <input type="number" id="priceInput" placeholder="Price" min="0" step="0.01">
+                    <input type="number" id="quantityInput" placeholder="Quantity" min="1">
+                    <button onclick="calculateTotal()">Calculate Total</button>
+                    <div class="output-box" id="totalOutput"></div>
+                </div>
+                
+                <div class="card">
+                    <h3>String Formatter</h3>
+                    <p>Enter text to format:</p>
+                    <input type="text" id="formatInput" placeholder="Enter text">
+                    <select id="formatOption">
+                        <option value="uppercase">UPPERCASE</option>
+                        <option value="lowercase">lowercase</option>
+                        <option value="capitalize">Capitalize Words</option>
+                    </select>
+                    <button onclick="formatText()">Format Text</button>
+                    <div class="output-box" id="formatOutput"></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Part 3: JavaScript Loops -->
+        <section class="part">
+            <h2>Part 3: JavaScript Loops</h2>
+            <p>Repetition and iteration with for, while, and forEach</p>
+            
+            <div class="flex-container">
+                <div class="card">
+                    <h3>Countdown Generator</h3>
+                    <p>Enter a number for countdown:</p>
+                    <input type="number" id="countdownInput" placeholder="Enter number" min="1" max="20">
+                    <button onclick="startCountdown()">Start Countdown</button>
+                    <div class="output-box" id="countdownOutput"></div>
+                </div>
+                
+                <div class="card">
+                    <h3>User List Iterator</h3>
+                    <p>List of users processed with forEach:</p>
+                    <ul class="user-list" id="userList">
+                        <li>John Doe <span>25 years</span></li>
+                        <li>Jane Smith <span>32 years</span></li>
+                        <li>Bob Johnson <span>45 years</span></li>
+                        <li>Alice Williams <span>29 years</span></li>
+                    </ul>
+                    <button onclick="processUsers()">Process Users</button>
+                    <div class="output-box" id="userListOutput"></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Part 4: DOM Manipulation -->
+        <section class="part">
+            <h2>Part 4: DOM Manipulation</h2>
+            <p>Making the page interactive with DOM methods</p>
+            
+            <div class="interactive-area">
+                <h3>Element Manipulation</h3>
+                <div class="dom-element" id="element1">Click me to change my style!</div>
+                <div class="dom-element" id="element2">Hover over me to see an effect!</div>
+                <div class="dom-element" id="element3">Double click me to remove me!</div>
+                <button onclick="addNewElement()">Add New Element</button>
+                <button onclick="resetElements()">Reset Elements</button>
+            </div>
+            
+            <div class="interactive-area">
+                <h3>Dynamic Content</h3>
+                <p>Click the button to change the color:</p>
+                <div class="color-box" id="colorBox">Color Box</div>
+                <button onclick="changeColor()">Change Color</button>
+                <button onclick="toggleVisibility()">Toggle Visibility</button>
+            </div>
+            
+            <div class="interactive-area">
+                <h3>Event Handling</h3>
+                <p>Click counter: <span class="counter" id="clickCounter">0</span></p>
+                <button id="incrementButton">Increment Counter</button>
+                <button id="decrementButton">Decrement Counter</button>
+                <button id="resetCounterButton">Reset Counter</button>
+            </div>
+        </section>
+    </div>
+     <script src="script.js"></script>
+    </body>
+</html>
